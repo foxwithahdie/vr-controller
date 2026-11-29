@@ -4713,7 +4713,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "1.2pF"
 			(at 55.88 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7556,7 +7556,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "3.0nH"
 			(at 59.69 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10776,7 +10776,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "1.8pF"
 			(at 71.12 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
