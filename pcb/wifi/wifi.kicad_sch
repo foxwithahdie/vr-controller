@@ -5608,7 +5608,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "2951c81a-843f-4e08-bd87-c556b66556bc")
 		(property "Reference" "L2"
@@ -10195,7 +10195,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d933e248-4a7e-4c57-a9e9-2194eb5e9e18")
 		(property "Reference" "C8"
 			(at 44.704 48.514 90)
