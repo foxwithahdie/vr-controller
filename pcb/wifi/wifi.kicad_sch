@@ -3054,12 +3054,6 @@
 		(uuid "91bc8f33-22ae-4ad4-aadf-0567eae8066c")
 	)
 	(junction
-		(at 271.78 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99c18ecd-f022-4f3c-b1e0-7d5b7fa0a4c1")
-	)
-	(junction
 		(at 204.47 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3136,12 +3130,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2cfb820-ee21-4d47-b0b4-f9393229c1cf")
-	)
-	(junction
-		(at 271.78 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed425ce9-c9d2-42a9-a963-df430fc18d12")
 	)
 	(junction
 		(at 180.34 140.97)
@@ -4200,16 +4188,6 @@
 			(type default)
 		)
 		(uuid "fe55cd46-1c23-43e3-a370-bfc0ef48f8f1")
-	)
-	(wire
-		(pts
-			(xy 271.78 38.1) (xy 271.78 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec20c0b-93ab-492e-ab02-df3462047431")
 	)
 	(wire
 		(pts
@@ -6382,87 +6360,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 271.78 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4ab3c6d0-938c-4c9d-8c52-cef38ba7a248")
-		(property "Reference" "C5"
-			(at 265.938 44.704 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 275.082 44.704 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 272.7452 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 271.78 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fbe64d7a-8437-4ac5-a67c-7b1eff0983ed")
-		)
-		(pin "1"
-			(uuid "a18aa9c1-1c2c-455a-9926-d73f9fee7959")
-		)
-		(instances
-			(project "wifi"
-				(path "/cab5c3ac-9821-4913-9e7a-554539370212"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 240.03 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -7514,7 +7411,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "2.2k"
 			(at 165.1 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8462,7 +8359,7 @@
 				)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "2.2k"
 			(at 165.1 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
