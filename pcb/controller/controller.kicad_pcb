@@ -303,7 +303,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "4.7K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1c229ffb-e4f0-49da-abb2-c0a097ca3be3")
@@ -461,7 +461,7 @@
 		(at 117.2 111.8625 -90)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
-		(property "Reference" "PWR"
+		(property "Reference" "D2"
 			(at -0.0625 -1.8 90)
 			(layer "F.SilkS")
 			(uuid "6ad2fd8a-3e5d-4a14-8a11-ac9f1a310bbf")
@@ -746,8 +746,8 @@
 		(units
 			(unit
 				(name "A")
-				(pins "32" "17" "15" "16" "28" "29" "5" "6" "7" "8" "2" "31" "30" "27"
-					"1" "18" "19" "33" "9" "20" "23" "22" "26" "25" "3" "4" "10" "11" "12"
+				(pins "32" "17" "15" "16" "28" "29" "5" "6" "7" "8" "2" "31" "1" "27"
+					"30" "18" "19" "33" "9" "20" "23" "22" "26" "25" "3" "4" "10" "11" "12"
 					"13" "14" "21" "24"
 				)
 			)
@@ -4514,7 +4514,7 @@
 		(layer "F.Cu")
 		(uuid "685f7f72-5aee-4c38-a3b1-67afb9e036da")
 		(at 102.02097 80.69)
-		(property "Reference" "JOYSTICK"
+		(property "Reference" "R6"
 			(at 0.17903 0.51 90)
 			(layer "F.SilkS")
 			(uuid "d739761e-476e-4750-83a3-de6f94871ec2")
@@ -5383,7 +5383,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "4.7K"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "0c2d76d6-0e06-4930-a9e8-ffae25ac3d85")
@@ -5870,7 +5870,7 @@
 		(at 124.39597 83.01 90)
 		(descr "Ultra-small-sized Tactile Switch with High Contact Reliability, Top-actuated Model, without Ground Terminal, without Boss")
 		(tags "Tactile Switch")
-		(property "Reference" "RST"
+		(property "Reference" "SW1"
 			(at 0.01 2.40403 90)
 			(layer "F.SilkS")
 			(uuid "2831a7ae-db67-4b4d-9fae-78f99a8dcf61")
@@ -7416,7 +7416,7 @@
 		(at 130 85.3375 90)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
-		(property "Reference" "USR"
+		(property "Reference" "D1"
 			(at -0.2625 -1.8 90)
 			(layer "F.SilkS")
 			(uuid "6c2fbc3d-07ad-4676-915c-90ef04362301")
@@ -9527,7 +9527,7 @@
 		(at 112.79597 62.109999 90)
 		(descr "Ultra-small-sized Tactile Switch with High Contact Reliability, Top-actuated Model, without Ground Terminal, without Boss")
 		(tags "Tactile Switch")
-		(property "Reference" "BOOT"
+		(property "Reference" "SW2"
 			(at 0 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "861ba407-1382-498f-b473-9a49f6d48a79")

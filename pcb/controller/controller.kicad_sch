@@ -10440,7 +10440,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "4.7K"
 			(at 153.416 111.506 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14923,7 +14923,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "4.7K"
 			(at 148.082 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
