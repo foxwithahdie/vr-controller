@@ -149,3 +149,6 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/kicad,c++,linux,macos,windows
+
+# KiCad local history (nested git repos)
+.history/
