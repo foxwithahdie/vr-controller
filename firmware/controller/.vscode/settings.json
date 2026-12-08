@@ -31,5 +31,5 @@
   "idf.customExtraVars": {
     "IDF_TARGET": "esp32h2"
   },
-  "idf.currentSetup": "/home/rburdette/.espressif/v6.0.1/esp-idf"
+  "idf.currentSetup": "/home/rburdette/.espressif/v6.1/esp-idf"
 }
